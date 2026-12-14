@@ -43,8 +43,10 @@ The Census 5-year dataset was used instead of the 1-year because 1-year data onl
 6. **Visualize:** line charts, histograms and regression plots (Matplotlib and Seaborn), plus interactive county choropleth maps (Altair) for change in ownership, home value, age, and 2020–2024 income.
 
 ## Visualizations
-
+![Average Colorado home value, Zillow](images/zillow-avg-home-value.png)
 ![Percent change in home ownership by county](images/ownership-change-map.png)
+![Owners vs renters by period](images/owners-vs-renters.png)
+
 
 ## Running the Notebook
 

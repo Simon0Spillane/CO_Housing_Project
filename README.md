@@ -12,7 +12,6 @@ A data science project that looks at how home prices, age, population and income
 
    
    *Hypothesis:* counties with an older average age would have higher ownership rates.
-
 ## Key Findings
 
 - **Home values more than doubled** in Colorado between 2010 and 2024.
@@ -30,7 +29,7 @@ A data science project that looks at how home prices, age, population and income
 | Population forecast by county | [Colorado State Demography Office](https://demography.dola.colorado.gov/assets/html/county.html) | Average population per 5-year window |
 | Mean age by county | [Colorado State Demography Office](https://demography.dola.colorado.gov/assets/html/county.html) | Average age per 5-year window |
 
-The Census 5-year dataset was used instead of the 1-year version because the 1-year data only covers counties with more than 65,000 people. This also limits the analysis to 2010 onward.
+The Census 5-year dataset was used instead of the 1-year because 1-year data only covers counties with more than 65,000 people.
 
 ## Methodology
 
@@ -40,16 +39,6 @@ The Census 5-year dataset was used instead of the 1-year version because the 1-y
 4. **Merge:** join everything onto the Census data by county and window, giving one 192-row table (64 counties × 3 windows).
 5. **Compare:** build a 15-year change table (2020–2024 minus 2010–2014) for ownership rate, home value, age and population.
 6. **Visualize:** line charts, histograms and regression plots (Matplotlib and Seaborn), plus interactive county choropleth maps (Altair) for change in ownership, home value, age, and 2020–2024 income.
-
-## Repository Contents
-
-```
-├── housing_data_project_final.ipynb                               # main notebook
-├── HDPulse_data_export.csv                                        # income data (NIH)
-├── forecast1yrcounty.csv                                          # population forecast (CO Demography Office)
-├── meanage.csv                                                    # mean age (CO Demography Office)
-└── County_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv         # Zillow home values
-```
 
 ## Running the Notebook
 
@@ -74,7 +63,7 @@ pip install pandas numpy matplotlib seaborn altair vega_datasets requests
    import os
    census_key = os.environ["CENSUS_API_KEY"]
    ```
-3. Put the four CSV files in the same folder as the notebook. A few of them were lightly edited after download (the HDPulse export was trimmed to county rows only, and the header rows in the state files are skipped with `header=`), so fresh downloads may need the same cleanup.
+3. Put the four CSV files in the same folder as the notebook.
 4. Run all cells in order.
 
 > **Note:** The Altair maps are interactive and won't render in GitHub's notebook preview. Open the notebook in Jupyter (or [nbviewer](https://nbviewer.org/)) to see them.
@@ -85,12 +74,9 @@ pip install pandas numpy matplotlib seaborn altair vega_datasets requests
 - The Census ACS 5-year data used here starts in 2010, so earlier years aren't included.
 - Zillow didn't have enough sales data for 7 small counties, so they show up as gaps in home value results.
 - Income data is only available for 2020–2024.
-- Small counties (e.g., Mineral, Gilpin, Lake) can show large percentage swings from small changes in household counts.
-
-## Future Work
-
-One open question is whether ownership stayed high because many buyers locked in low-rate mortgages before COVID. Answering that would take mortgage and interest-rate data, plus a longer time range from other sources.
+- Small counties (e.g., Mineral, Gilpin, Lake) can show large percentage swings from small changes in households.
 
 ## Author
 
 Simon Spillane, University of Colorado
+Claude(Anthropic) was used for formatting

@@ -15,12 +15,10 @@ A data science project that looks at how home prices, age, population and income
 
 ## Key Findings
 
-- **Home values more than doubled** in Colorado between 2010 and 2024. Prices bottomed out around 2012 after the financial crisis and climbed steadily after that, with a small dip after COVID.
-- **Ownership did not fall as prices rose.** The median county ownership rate went up about 2 points over 15 years, and the number of owner households grew faster than renter households in the most recent period. This went against the first hypothesis.
-- **County-level price growth didn't predict ownership change.** Counties where values rose the most (resort counties like Pitkin and San Miguel) did not gain more owners. Pitkin actually lost some.
-- **Older counties own more.** There is a clear positive relationship between a county's average age and its ownership rate, and that relationship held almost unchanged across all three periods. This supports the second hypothesis.
-- **Change in age and population growth were not strong predictors.** Counties that aged faster or grew faster did not see bigger shifts in ownership; the overall age of a county mattered more than how much it changed.
-- **Geography:** ownership gains were concentrated in population centers, while many rural counties lost ownership. The eastern plains had the smallest home value increases and the lowest incomes. The Denver suburbs (Douglas, Elbert) had the highest incomes.
+- **Home values more than doubled** in Colorado between 2010 and 2024.
+- **Ownership did not fall as prices rose.** The median county ownership rate went up about 2 points over 15 years.
+- **County-level price growth didn't predict ownership change.** Counties where values rose the most did not gain more owners.
+- **Older counties own more.** There is a clear positive relationship between average age and ownership rate.
 
 ## Data Sources
 

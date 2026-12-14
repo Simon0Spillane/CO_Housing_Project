@@ -1,6 +1,4 @@
-# Colorado Household Ownership, Income, and Age 
-
-# (2010–2024)
+# Colorado Household Ownership, Income, and Age /t(2010–2024)
 
 A data science project that looks at how home prices, age, population and income relate to home ownership across Colorado's 64 counties. It combines U.S. Census renter/owner data with Zillow home values and Colorado demographic data.
 

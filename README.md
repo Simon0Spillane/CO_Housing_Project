@@ -79,4 +79,6 @@ pip install pandas numpy matplotlib seaborn altair vega_datasets requests
 ## Author
 
 Simon Spillane, University of Colorado
+
+
 Claude(Anthropic) was used for formatting

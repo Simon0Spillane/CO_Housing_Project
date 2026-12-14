@@ -5,8 +5,12 @@ A data science project that looks at how home prices, age, population and income
 ## Research Questions
 
 1. **How do home prices relate to owning vs. renting?**
+
+
    *Hypothesis:* as home prices rose, more people would rent instead of owning.
-2. **How does home ownership relate to age?**
+3. **How does home ownership relate to age?**
+
+   
    *Hypothesis:* counties with an older average age would have higher ownership rates.
 
 ## Key Findings

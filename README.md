@@ -42,6 +42,10 @@ The Census 5-year dataset was used instead of the 1-year because 1-year data onl
 5. **Compare:** build a 15-year change table (2020–2024 minus 2010–2014) for ownership rate, home value, age and population.
 6. **Visualize:** line charts, histograms and regression plots (Matplotlib and Seaborn), plus interactive county choropleth maps (Altair) for change in ownership, home value, age, and 2020–2024 income.
 
+## Visualizations
+
+![Percent change in home ownership by county](images/ownership-change-map.png)
+
 ## Running the Notebook
 
 ### Requirements
